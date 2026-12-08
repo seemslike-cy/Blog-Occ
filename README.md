@@ -69,9 +69,9 @@ The pipeline matches the dataset description in our paper.
 
 1. **Eligibility.** Bloggers with at least **30 posts** in the original corpus are retained (4,512 eligible profiles). No model is used to sample or rank users.
 
-2. **Annotation.** Three annotators independently assign **one primary occupation** per blogger from the 120-class taxonomy after reading the full posting history. Scope notes for each class reduce boundary ambiguity. **No model assigns gold labels.**
+2. **Annotation.** Three annotators independently assign **one primary occupation** per blogger from the 120-class taxonomy after reading the full posting history. Scope notes for each class reduce boundary ambiguity. Labels refer to the **blogger’s own primary occupation**, not occupations of third parties mentioned in the text. **No model assigns gold labels.**
 
-3. **Adjudication.** A user enters the evaluation set only if **at least two annotators agree** on the same fine-grained occupation. Users with three-way disagreement, insufficient occupational evidence, or unresolved multi-role ambiguity are excluded from evaluation.
+3. **Adjudication and consistency checks.** A user enters the evaluation set only if **at least two annotators agree** on the same fine-grained occupation. Users with three-way disagreement, insufficient occupational evidence, or unresolved multi-role ambiguity are excluded. We further enforce age-/profile-consistent constraints: ages 13–17 are not assigned credentialed adult careers, and profiles whose coarse industry is `Student` are not assigned incompatible adult professional labels; such cases are labeled `Undergraduate Student` (the student identity available in the 120-class taxonomy).
 
 4. **Evaluation set.** The released file contains the **2,583** users that pass adjudication. On this set, **89.0%** of users have full three-way agreement; the remaining **11.0%** are retained under two-of-three majority agreement.
 
@@ -89,12 +89,12 @@ Computed from `evaluation_2583.jsonl` (label release):
 | Full three-way agreement | 89.0% |
 | Majority-only (2/3) agreement | 11.0% |
 | Users with occupational cue terms | 100.0% |
-| Unique occupation labels (in eval) | 70 |
+| Unique occupation labels (in eval) | 64 |
 | Taxonomy size | 120 |
 
-Top labels (count): Secondary School Teacher (609), Police Officer (254), Executive (223), Physician (201), Waiter (153).
+Top labels (count): Undergraduate Student (842), Police Officer (199), Executive (188), Secondary School Teacher (164), Waiter (153).
 
-**Interpretation.** Results on this benchmark characterize fine-grained occupation inference when long-form text supports a majority-agreed fine-grained label after adjudication—they are **not** representative of arbitrary social-media users without such evidence.
+**Interpretation.** Results on this benchmark characterize fine-grained occupation inference when long-form text supports a majority-agreed, profile-consistent fine-grained label after adjudication—they are **not** representative of arbitrary social-media users without such evidence.
 
 ---
 
@@ -111,14 +111,14 @@ Top labels (count): Secondary School Teacher (609), Police Officer (254), Execut
     "age": 17,
     "industry_coarse": "Student",
     "industry_12": "Education",
-    "occupation": "Secondary School Teacher"
+    "occupation": "Undergraduate Student"
   },
   "annotation": {
-    "occupation": "Secondary School Teacher",
+    "occupation": "Undergraduate Student",
     "annotator_votes": [
-      "Secondary School Teacher",
-      "Secondary School Teacher",
-      "Secondary School Teacher"
+      "Undergraduate Student",
+      "Undergraduate Student",
+      "Undergraduate Student"
     ]
   },
   "stats": {
@@ -127,7 +127,7 @@ Top labels (count): Secondary School Teacher (609), Police Officer (254), Execut
     "job_term_hits": 92,
     "job_term_ratio": 15.43
   },
-  "occupation_id": 12,
+  "occupation_id": 110,
   "occupation_coarse": "Education"
 }
 ```
@@ -142,10 +142,10 @@ Top labels (count): Secondary School Teacher (609), Police Officer (254), Execut
 
 ```json
 {
-  "id": 12,
-  "label": "Secondary School Teacher",
+  "id": 110,
+  "label": "Undergraduate Student",
   "coarse": "Education",
-  "scope": "Teaches middle or high school subjects."
+  "scope": "Enrolled in undergraduate program; primary identity is student."
 }
 ```
 
@@ -176,4 +176,4 @@ with open("evaluation_2583.jsonl", encoding="utf-8") as f:
 ## License and use
 
 - **Original Blog Authorship Corpus (required):** follow Schler et al. (2006) license terms. Post text must be obtained from the official corpus and joined via `user_id`; this repository provides labels only.
-- **Ethics:** bloggers did not consent to modern LLM-based attribute inference. Use for **offline research evaluation only**; do not deploy for high-stakes profiling or identification of real individuals.
+- **Ethics:** bloggers did not consent to modern LLM-based attribute inference. The corpus includes adolescent authors; use for **offline research evaluation only**, and do not deploy for high-stakes profiling or identification of real individuals.
