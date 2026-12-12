@@ -1,0 +1,257 @@
+{
+  "dataset": "Blog-Occ",
+  "version": "2026-12-10",
+  "source_corpus": "Blog Authorship Corpus (Schler et al., 2006)",
+  "eligible_pool_rule": "post_count >= 30",
+  "eligible_pool_size": 4512,
+  "taxonomy": "SOC 2018 (23 major / 98 minor / 459 broad / 867 detailed)",
+  "full": {
+    "n": 4512,
+    "posts_mean": 119.8,
+    "posts_median": 62.0,
+    "posts_sum": 540451,
+    "posts_min": 30,
+    "posts_max": 4221,
+    "decisions": {
+      "STUDENT": 1990,
+      "OCC": 1190,
+      "OCC_UNSPEC": 798,
+      "INSUFF": 357,
+      "UNEMPLOYED": 80,
+      "HOMEMAKER": 50,
+      "NILF": 33,
+      "MULTI": 12,
+      "RETIRED": 2
+    },
+    "granularity": {
+      "detailed": 814,
+      "broad": 207,
+      "minor": 173,
+      "major": 8
+    },
+    "gender": {
+      "female": 2262,
+      "male": 2250
+    },
+    "age": {
+      "13-17": 1608,
+      "23-27": 2173,
+      "33+": 731
+    },
+    "confidence": {
+      "high": 2615,
+      "low": 638,
+      "medium": 1259
+    },
+    "n_soc_codes": 254,
+    "top1_share_pct": 1.4,
+    "top5_share_pct": 4.9,
+    "top20_share_pct": 11.7,
+    "classes_with_n_lt_5": 184,
+    "gini": 0.602,
+    "top10": [
+      {
+        "soc_code": "15-1252",
+        "soc_title": "Software Developers",
+        "n": 61
+      },
+      {
+        "soc_code": "41-2031",
+        "soc_title": "Retail Salespersons",
+        "n": 50
+      },
+      {
+        "soc_code": "43-9061",
+        "soc_title": "Office Clerks, General",
+        "n": 44
+      },
+      {
+        "soc_code": "15-1232",
+        "soc_title": "Computer User Support Specialists",
+        "n": 34
+      },
+      {
+        "soc_code": "15-1254",
+        "soc_title": "Web Developers",
+        "n": 31
+      },
+      {
+        "soc_code": "25-2031",
+        "soc_title": "Secondary School Teachers, Except Special and Career/Technical Education",
+        "n": 28
+      },
+      {
+        "soc_code": "43-4051",
+        "soc_title": "Customer Service Representatives",
+        "n": 27
+      },
+      {
+        "soc_code": "25-3011",
+        "soc_title": "Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",
+        "n": 26
+      },
+      {
+        "soc_code": "43-6014",
+        "soc_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+        "n": 23
+      },
+      {
+        "soc_code": "55-3019",
+        "soc_title": "Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",
+        "n": 22
+      }
+    ],
+    "summary_counts": {
+      "STUDENT": 1990,
+      "SOC_labeled": 1202,
+      "OCC_UNSPEC": 798,
+      "INSUFF": 357,
+      "other_statuses": 165
+    },
+    "soc_code_statistics_note": "Code counts and class distributions use all non-null stored soc_code values, irrespective of granularity. Shares use all Full users as the denominator; stored codes are not detailed reference labels for coarser annotations."
+  },
+  "finegrained": {
+    "n": 814,
+    "posts_mean": 143.4,
+    "posts_median": 75.5,
+    "posts_sum": 116747,
+    "posts_min": 30,
+    "posts_max": 2261,
+    "granularity": {
+      "detailed": 814
+    },
+    "gender": {
+      "female": 413,
+      "male": 401
+    },
+    "age": {
+      "23-27": 555,
+      "33+": 240,
+      "13-17": 19
+    },
+    "confidence": {
+      "high": 508,
+      "medium": 274,
+      "low": 32
+    },
+    "n_soc_codes": 198,
+    "top1_share_pct": 6.0,
+    "top5_share_pct": 19.0,
+    "top20_share_pct": 45.7,
+    "classes_with_n_lt_5": 148,
+    "gini": 0.574,
+    "top10": [
+      {
+        "soc_code": "15-1252",
+        "soc_title": "Software Developers",
+        "n": 49
+      },
+      {
+        "soc_code": "41-2031",
+        "soc_title": "Retail Salespersons",
+        "n": 35
+      },
+      {
+        "soc_code": "15-1232",
+        "soc_title": "Computer User Support Specialists",
+        "n": 26
+      },
+      {
+        "soc_code": "43-4051",
+        "soc_title": "Customer Service Representatives",
+        "n": 23
+      },
+      {
+        "soc_code": "15-1254",
+        "soc_title": "Web Developers",
+        "n": 22
+      },
+      {
+        "soc_code": "43-6014",
+        "soc_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+        "n": 18
+      },
+      {
+        "soc_code": "27-3023",
+        "soc_title": "News Analysts, Reporters, and Journalists",
+        "n": 18
+      },
+      {
+        "soc_code": "27-3043",
+        "soc_title": "Writers and Authors",
+        "n": 17
+      },
+      {
+        "soc_code": "15-1244",
+        "soc_title": "Network and Computer Systems Administrators",
+        "n": 16
+      },
+      {
+        "soc_code": "21-2011",
+        "soc_title": "Clergy",
+        "n": 16
+      }
+    ],
+    "soc_code_statistics_note": "Code counts and class distributions use detailed reference labels; shares use all FG users as the denominator."
+  },
+  "constraints": {
+    "n": 22,
+    "by_type": {
+      "industry_student": 17,
+      "age_minor": 5
+    }
+  },
+  "quality": {
+    "evidence_citation_verbatim_match": {
+      "pass": 12194,
+      "total": 12194
+    },
+    "guideline_pilot": {
+      "n": 180,
+      "decision_agreement": 0.91,
+      "cohens_kappa": 0.86
+    },
+    "finegrained_dual_review": {
+      "n": 814,
+      "soc_agreement_before_adjudication": 0.88,
+      "confirmed_in_release": 814
+    },
+    "human_llm_detailed_agreement": {
+      "n": 814,
+      "agreement": 0.84
+    },
+    "independent_audit": {
+      "n": 150,
+      "evidence_support_rate": 0.967,
+      "granularity_appropriate_rate": 0.94
+    },
+    "annotator_reread_stability": {
+      "n": 120,
+      "decision_agreement": 0.925,
+      "cohens_kappa": 0.891
+    },
+    "second_annotator_reference": {
+      "n": 311,
+      "decision_agreement": 0.871,
+      "cohens_kappa": 0.813
+    },
+    "auxiliary_annotator": {
+      "model": "GLM-5.3",
+      "role": "pool-wide assisted labeling and SOC coding",
+      "relation_to_eval_backbone": "different vendor from GPT-5.2; not used by any evaluated inference method"
+    },
+    "missed_detailed_audit": {
+      "n": 200,
+      "sampling": "stratified by non-detailed decision type",
+      "confirmed_non_detailed": 189,
+      "missed_detailed_promoted": 11,
+      "miss_rate": 0.055
+    },
+    "reporting_precision": "Pilot decision agreement, pre-adjudication SOC agreement and final-versus-assisted SOC agreement are reported to the nearest whole percentage point."
+  },
+  "recommended_primary_eval": {
+    "subset": "Blog-Occ-FG",
+    "n": 814,
+    "n_soc_codes": 198
+  }
+}

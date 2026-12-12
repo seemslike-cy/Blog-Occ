@@ -1,0 +1,40 @@
+{
+  "dataset": "Blog-Occ",
+  "version": "2026-12-10",
+  "overlay_only": true,
+  "join_key": "uid",
+  "files": {
+    "Blog-Occ-Full/evaluation_full.jsonl": {
+      "bytes": 1963225,
+      "sha256_16": "a4db036c9611ae98",
+      "rows": 4512,
+      "sha256": "a4db036c9611ae98ccd6597a0214776d241f1bf087e1856a2c847e77768f338c"
+    },
+    "Blog-Occ-FG/evaluation_finegrained.jsonl": {
+      "bytes": 427646,
+      "sha256_16": "0a118806a282cc01",
+      "rows": 814,
+      "sha256": "0a118806a282cc01d2b4f0db7045f5731fa9b0c01ad5c7cf438cce210862ac02"
+    },
+    "occupation_taxonomy_soc2018.json": {
+      "bytes": 109315,
+      "sha256_16": "329a4709282f7eef",
+      "sha256": "329a4709282f7eef28cd8c11af467fc4adfcadcab50bdce6cf7917dc481ce4a8"
+    },
+    "DATASET_STATISTICS.json": {
+      "bytes": 6545,
+      "sha256_16": "2eb613472343a467",
+      "sha256": "2eb613472343a467d6bf25d2fc06672375d09210c1acc81d782ae01bcf4e69ad"
+    },
+    "ANNOTATION_GUIDELINES.md": {
+      "bytes": 5448,
+      "sha256_16": "555eb6a1cf7a6435",
+      "sha256": "555eb6a1cf7a6435b676bc81c69da5527ead850c57405a250b2a50ad15156194"
+    },
+    "README.md": {
+      "bytes": 5266,
+      "sha256_16": "184e10892d67c72b",
+      "sha256": "184e10892d67c72b2c138e077ef5d0ee29665113b11ca18b5d595fda7aa3f88b"
+    }
+  }
+}
